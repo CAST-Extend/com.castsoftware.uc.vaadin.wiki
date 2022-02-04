@@ -6,7 +6,7 @@ The extension is published under GNU LGPL v3 open source license
 # Table of content
 - [Introduction](#introduction)
 - [In what situation should you install this extension?](#situation)
-- [Groovy versions compatibility](#compatibility)
+- [Vaadin versions compatibility](#compatibility)
 - [CAST AIP versions compatibility](#aipcompatibility)
 - [Supported DBMS servers](#supporteddbms)
 - [Configuration instructions](#configuration)
@@ -36,7 +36,8 @@ When your JEE application makes usage of Vaadin as presentation layer. Use cases
 <a name="compatibility"></a>
 # Vaadin versions compatibility
 
-This extension is compatible with old versions of Vaadin: version tested in 7.x    
+This extension is compatible with old versions of Vaadin: version tested is 7.x    
+TODO: add a table of all version of Vaadin, and add comments : supported or non tested.   
 
 <a name="aipcompatibility"></a>
 # CAST AIP versions compatibility
@@ -91,7 +92,7 @@ none
 ## List of links between custom objects
 | link type       | Caller type     | Callee type     | Comment                                                         | 
 | ----------------|:----------------|:----------------|:----------------------------------------------------------------|
-|  Calllink       | Java method    |  Java method  |                                            |
+|  callLink       | Java field      |  Java method    | based on parameters of @AddListener annotation                     |
 
 
 
@@ -118,13 +119,13 @@ none
 # Limitations and potential enhancements
 
 - Provide a TCC configuration      
-- Provide a configuration for SecurityAnalyzer  (.blackbox.xml file). So far, the attempt was not conclusive (try to define Component getters as input)..   
+- Provide a configuration for SecurityAnalyzer  (.blackbox.xml file). So far, the attempt was not conclusive (try to define Component getters as input).   
 
 <a name="releasenotes"></a>
 # Extension versions Release Notes
 
 ## Version 1.0.0
 Initial public version.   
-Basic linking from View to Component, based on naming convertion: Views named xxxView and components named xxxComponent.   
+Basic linking from View to Component, based on @AddListener annotation and on naming convertion: Views named xxxView and components named xxxComponent.   
 
 
